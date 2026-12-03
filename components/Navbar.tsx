@@ -57,9 +57,11 @@ export default function Navbar() {
             />
           </form>
 
-          <span
+          <Link
+            href="/favorites"
+            aria-label="Favorites"
             title="Favorites"
-            className="relative px-2 py-1 text-xl text-brand"
+            className="relative rounded-lg px-2 py-1 text-xl text-brand"
           >
             ♥
             {favorites.ids.length > 0 && (
@@ -67,7 +69,7 @@ export default function Navbar() {
                 {favorites.ids.length}
               </span>
             )}
-          </span>
+          </Link>
 
           <Link
             href="/cart"
